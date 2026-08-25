@@ -1,0 +1,1772 @@
+/* TEMA GLOBAL */
+:root {
+    --biru-primer: #004aad;
+    --biru-laut: #006994;
+    --putih: #ffffff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND VIDEO HALAMAN AWAL */
+
+.bg-video {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* VIDEO BACKGROUND */
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* LAPISAN TRANSPARAN */
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 40, 100, 0.35);
+    z-index: -1;
+}
+
+/* KONTEN DI TENGAH */
+
+.home-content {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    text-align: center;
+
+    color: #ffffff;
+    padding: 30px;
+
+    box-sizing: border-box;
+}
+
+/* ==============================
+   JUDUL GENZ EDUKASI
+   ============================== */
+
+.home-content {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    text-align: center;
+
+    color: #ffffff;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* LOGO UTAMA */
+
+.logo-title {
+    margin: 0 auto 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-family: "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif;
+    font-weight: 900;
+    line-height: 0.85;
+
+    transform: rotate(-2deg);
+}
+
+/* GenZ */
+
+.logo-title .genz {
+    display: inline-block;
+
+    font-size: clamp(60px, 7vw, 105px);
+
+    color: #ffffff;
+
+    -webkit-text-stroke: 7px #004aad;
+
+    text-shadow:
+        0 8px 0 #003b8f,
+        0 10px 15px rgba(0, 0, 0, 0.45);
+
+    letter-spacing: -4px;
+
+    position: relative;
+    z-index: 2;
+}
+
+/* Efek garis bawah GenZ */
+
+.logo-title .genz::after {
+    content: "";
+    position: absolute;
+
+    left: 5%;
+    bottom: -10px;
+
+    width: 90%;
+    height: 14px;
+
+    background: #ffc928;
+
+    border-radius: 50%;
+
+    transform: rotate(-3deg);
+
+    z-index: -1;
+}
+
+/* EDUKASI */
+
+.logo-title .edukasi {
+    display: inline-block;
+
+    margin-top: 8px;
+
+    font-size: clamp(55px, 6.5vw, 95px);
+
+    color: #ffd21c;
+
+    -webkit-text-stroke: 5px #ffffff;
+
+    text-shadow:
+        0 7px 0 #e87900,
+        0 10px 0 #004aad,
+        0 14px 18px rgba(0, 0, 0, 0.4);
+
+    letter-spacing: -3px;
+
+    position: relative;
+}
+
+/* ==============================
+   TOMBOL MULAI
+   ============================== */
+
+.home-content .btn {
+    display: inline-block;
+
+    background: linear-gradient(
+        180deg,
+        #0875df 0%,
+        #004aad 100%
+    );
+
+    color: #ffffff;
+
+    padding: 18px 48px;
+    margin-top: 15px;
+
+    text-decoration: none;
+
+    border-radius: 50px;
+
+    font-family: "Arial Rounded MT Bold", Arial, sans-serif;
+
+    font-size: 21px;
+    font-weight: bold;
+
+    border: 3px solid #ffffff;
+
+    box-shadow:
+        0 6px 0 #003b8f,
+        0 10px 20px rgba(0, 0, 0, 0.35);
+
+    transition: all 0.25s ease;
+}
+
+/* HOVER TOMBOL */
+
+.home-content .btn:hover {
+    background: linear-gradient(
+        180deg,
+        #1688f5 0%,
+        #006994 100%
+    );
+
+    transform: translateY(-4px) scale(1.04);
+
+    box-shadow:
+        0 9px 0 #003b8f,
+        0 14px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* SAAT DITEKAN */
+
+.home-content .btn:active {
+    transform: translateY(3px) scale(0.98);
+
+    box-shadow:
+        0 3px 0 #003b8f,
+        0 5px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================================
+   MENU PAGE
+   ========================================= */
+
+/* Halaman menu */
+.menu-page {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Video background khusus menu */
+.menu-page .video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    object-fit: cover;
+
+    z-index: -2;
+}
+
+/* Overlay agar menu lebih mudah dilihat */
+.menu-page .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    background: rgba(0, 20, 60, 0.38);
+
+    z-index: -1;
+}
+
+/* Kontainer menu transparan */
+.menu-content {
+    position: relative;
+    z-index: 2;
+
+    width: min(800px, 90%);
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    background: transparent;
+    box-shadow: none;
+}
+
+/* Judul */
+.menu-content h2 {
+    margin: 0 0 30px 0;
+
+    color: #ffffff;
+
+    font-size: 38px;
+    font-weight: 700;
+
+    text-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.7),
+        0 0 10px rgba(255, 255, 255, 0.5);
+
+    letter-spacing: 0.5px;
+}
+
+/* Tombol menu */
+.menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 76px;
+
+    margin: 14px 0;
+
+    padding: 15px 30px;
+
+    box-sizing: border-box;
+
+    background: #0757b8;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    border-radius: 50px;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    border: 2px solid rgba(255, 255, 255, 0.18);
+
+    box-shadow:
+        0 6px 15px rgba(0, 0, 0, 0.35),
+        inset 0 1px 2px rgba(255, 255, 255, 0.15);
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Icon tombol */
+.menu-icon {
+    font-size: 27px;
+    margin-right: 12px;
+}
+
+/* Hover tombol */
+.menu-btn:hover {
+    background: #006994;
+
+    transform: scale(1.03);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.4),
+        0 0 15px rgba(0, 105, 148, 0.5);
+}
+
+/* Efek saat tombol ditekan */
+.menu-btn:active {
+    transform: scale(0.98);
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .menu-content {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .menu-content h2 {
+        font-size: 32px;
+        margin-bottom: 25px;
+    }
+
+    .menu-btn {
+        min-height: 65px;
+
+        font-size: 20px;
+
+        padding: 12px 20px;
+    }
+
+    .menu-icon {
+        font-size: 23px;
+        margin-right: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .menu-content {
+        width: 92%;
+        padding: 15px;
+    }
+
+    .menu-content h2 {
+        font-size: 28px;
+    }
+
+    .menu-btn {
+        min-height: 60px;
+
+        font-size: 17px;
+
+        border-radius: 35px;
+    }
+
+    .menu-icon {
+        font-size: 20px;
+    }
+}
+
+/* =====================================================
+   HALAMAN KUIS
+===================================================== */
+
+.kuis-page {
+
+    margin: 0;
+    padding: 0;
+
+    width: 100%;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at 15% 15%,
+            rgba(255,255,255,0.10) 0 70px,
+            transparent 71px
+        ),
+
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(255,255,255,0.08) 0 60px,
+            transparent 61px
+        ),
+
+        radial-gradient(
+            circle at 20% 85%,
+            rgba(255,255,255,0.07) 0 80px,
+            transparent 81px
+        ),
+
+        linear-gradient(
+            180deg,
+            #087db8 0%,
+            #076da4 50%,
+            #075f92 100%
+        );
+
+    font-family: Arial, sans-serif;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+
+/* =====================================================
+   KUCING DI ATAS
+===================================================== */
+
+.cat-top {
+
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 25px;
+    padding-bottom: 5px;
+
+    position: relative;
+
+    z-index: 5;
+}
+
+
+.karakter-kucing-besar {
+
+    width: 220px;
+    height: auto;
+
+    display: block;
+
+    object-fit: contain;
+
+    animation:
+        kucingNaikTurun
+        2.2s
+        ease-in-out
+        infinite;
+
+    filter:
+        drop-shadow(
+            0 10px 8px rgba(0,0,0,0.25)
+        );
+
+    transform-origin: center bottom;
+}
+
+
+/* =====================================================
+   ANIMASI KUCING
+===================================================== */
+
+@keyframes kucingNaikTurun {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-14px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =====================================================
+   AREA KUIS
+===================================================== */
+
+.kuis-content {
+
+    position: relative;
+
+    z-index: 3;
+
+    width: min(900px, 90%);
+
+    margin: 25px auto 50px;
+
+    padding: 30px 35px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    background:
+        rgba(255,255,255,0.10);
+
+    border:
+        2px solid rgba(255,255,255,0.22);
+
+    border-radius: 35px;
+
+    backdrop-filter:
+        blur(8px);
+
+    -webkit-backdrop-filter:
+        blur(8px);
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,0.18);
+}
+
+
+/* =====================================================
+   TOMBOL MULAI
+===================================================== */
+
+.start-kuis {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 300px;
+
+    padding: 16px 30px;
+
+    margin: 5px auto;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #005fc9,
+            #008fe5
+        );
+
+    color: #ffffff;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 15px rgba(0,0,0,0.25);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.start-kuis:hover {
+
+    transform: translateY(-3px) scale(1.03);
+
+    background:
+        linear-gradient(
+            135deg,
+            #0054b5,
+            #007bc8
+        );
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,0.30);
+}
+
+
+.start-kuis:active {
+
+    transform: scale(0.97);
+
+}
+
+
+/* =====================================================
+   LABEL
+===================================================== */
+
+.label-kucing {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px 22px;
+
+    margin-bottom: 18px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(0,105,180,0.85);
+
+    border:
+        2px solid rgba(255,255,255,0.25);
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 4px 10px rgba(0,0,0,0.15);
+}
+
+
+/* =====================================================
+   JUDUL PERTANYAAN
+===================================================== */
+
+.judul-kuis {
+
+    margin: 0 0 28px;
+
+    color: #ffffff;
+
+    font-size: 30px;
+
+    line-height: 1.4;
+
+    font-weight: 700;
+
+    text-align: center;
+
+    text-shadow:
+        0 3px 7px rgba(0,0,0,0.35);
+}
+
+
+/* =====================================================
+   PILIHAN JAWABAN
+===================================================== */
+
+.opsi-kuis {
+
+    width: 100%;
+
+    min-height: 68px;
+
+    display: flex;
+
+    align-items: center;
+
+    margin: 14px 0;
+
+    padding: 8px 18px;
+
+    box-sizing: border-box;
+
+    border: 3px solid #36a9e1;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #e8f6ff 100%
+        );
+
+    color: #063f85;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+/* =====================================================
+   HURUF A B C
+===================================================== */
+
+.huruf {
+
+    width: 48px;
+    height: 48px;
+
+    min-width: 48px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0058b8,
+            #008ce0
+        );
+
+    color: #ffffff;
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 4px 8px rgba(0,0,0,0.20);
+}
+
+
+/* =====================================================
+   TEKS JAWABAN
+===================================================== */
+
+.teks-jawaban {
+
+    flex: 1;
+
+    text-align: center;
+
+    padding: 0 45px 0 15px;
+
+}
+
+
+/* =====================================================
+   HOVER JAWABAN
+===================================================== */
+
+.opsi-kuis:hover {
+
+    transform:
+        translateY(-3px);
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #d5efff 100%
+        );
+
+    box-shadow:
+        0 8px 18px rgba(0,0,0,0.18);
+}
+
+
+.opsi-kuis:active {
+
+    transform:
+        scale(0.98);
+
+}
+
+
+/* =====================================================
+   HASIL KUIS
+===================================================== */
+
+.hasil-kuis {
+
+    text-align: center;
+
+    color: #ffffff;
+
+}
+
+
+/* =====================================================
+   KUCING HASIL
+===================================================== */
+
+.kucing-hasil {
+
+    width: 170px;
+    height: auto;
+
+    display: block;
+
+    margin: 0 auto 5px;
+
+    animation:
+        kucingNaikTurun
+        2.2s
+        ease-in-out
+        infinite;
+
+    filter:
+        drop-shadow(
+            0 8px 7px rgba(0,0,0,0.25)
+        );
+}
+
+
+/* =====================================================
+   SKOR
+===================================================== */
+
+.hasil-kuis h1 {
+
+    margin: 0;
+
+    color: #ffdf2b;
+
+    font-size: 90px;
+
+    line-height: 1;
+
+    font-weight: 800;
+
+    text-shadow:
+        0 5px 10px rgba(0,0,0,0.30);
+}
+
+
+.hasil-kuis h2 {
+
+    margin: 15px 0 28px;
+
+    color: #ffffff;
+
+    font-size: 30px;
+
+    text-shadow:
+        0 3px 6px rgba(0,0,0,0.25);
+}
+
+
+/* =====================================================
+   TOMBOL HASIL
+===================================================== */
+
+.hasil-tombol {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+.tombol-hasil {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 190px;
+
+    padding: 14px 24px;
+
+    border-radius: 40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #005fc9,
+            #008fe5
+        );
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 6px 14px rgba(0,0,0,0.22);
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.tombol-hasil:hover {
+
+    transform:
+        translateY(-3px) scale(1.03);
+
+    background:
+        linear-gradient(
+            135deg,
+            #0054b5,
+            #007bc8
+        );
+}
+
+
+/* =====================================================
+   RESPONSIVE TABLET
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .cat-top {
+
+        padding-top: 20px;
+
+    }
+
+
+    .karakter-kucing-besar {
+
+        width: 175px;
+
+    }
+
+
+    .kuis-content {
+
+        width: 92%;
+
+        margin-top: 20px;
+
+        padding: 25px 20px;
+
+        border-radius: 28px;
+
+    }
+
+
+    .start-kuis {
+
+        min-width: 0;
+
+        width: 90%;
+
+        font-size: 17px;
+
+    }
+
+
+    .judul-kuis {
+
+        font-size: 24px;
+
+    }
+
+
+    .opsi-kuis {
+
+        min-height: 60px;
+
+        font-size: 19px;
+
+    }
+
+
+    .huruf {
+
+        width: 43px;
+        height: 43px;
+
+        min-width: 43px;
+
+        font-size: 18px;
+
+    }
+
+
+    .teks-jawaban {
+
+        padding-right: 35px;
+
+    }
+
+
+    .hasil-kuis h1 {
+
+        font-size: 75px;
+
+    }
+
+
+    .hasil-kuis h2 {
+
+        font-size: 25px;
+
+    }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE HP
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .cat-top {
+
+        padding-top: 15px;
+
+    }
+
+
+    .karakter-kucing-besar {
+
+        width: 145px;
+
+    }
+
+
+    .kuis-content {
+
+        width: 94%;
+
+        margin-top: 15px;
+
+        padding: 20px 12px;
+
+        border-radius: 23px;
+
+    }
+
+
+    .label-kucing {
+
+        font-size: 14px;
+
+        padding: 8px 18px;
+
+    }
+
+
+    .judul-kuis {
+
+        font-size: 19px;
+
+        line-height: 1.35;
+
+        margin-bottom: 22px;
+
+    }
+
+
+    .opsi-kuis {
+
+        min-height: 55px;
+
+        padding: 6px 10px;
+
+        border-width: 2px;
+
+        font-size: 16px;
+
+    }
+
+
+    .huruf {
+
+        width: 38px;
+        height: 38px;
+
+        min-width: 38px;
+
+        font-size: 16px;
+
+    }
+
+
+    .teks-jawaban {
+
+        padding-left: 10px;
+        padding-right: 25px;
+
+    }
+
+
+    .start-kuis {
+
+        width: 95%;
+
+        padding: 13px 15px;
+
+        font-size: 15px;
+
+    }
+
+
+    .kucing-hasil {
+
+        width: 140px;
+
+    }
+
+
+    .hasil-kuis h1 {
+
+        font-size: 60px;
+
+    }
+
+
+    .hasil-kuis h2 {
+
+        font-size: 22px;
+
+        margin-bottom: 22px;
+
+    }
+
+
+    .hasil-tombol {
+
+        flex-direction: column;
+
+        width: 100%;
+
+    }
+
+
+    .tombol-hasil {
+
+        width: 90%;
+
+        font-size: 16px;
+
+    }
+
+}
+
+/* =========================================
+   HALAMAN VIDEO EDUKASI
+   ========================================= */
+
+.edukasi-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 50px 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    position: relative;
+    overflow-x: hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            #65d5f5 0%,
+            #a9eaff 55%,
+            #dff8ff 100%
+        );
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   KARTU UTAMA
+   ========================================= */
+
+.edukasi-card {
+    width: min(900px, 94%);
+    padding: 45px 42px 50px;
+
+    background: #ffffff;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 15px 35px rgba(0, 80, 140, 0.20),
+        0 5px 12px rgba(0, 0, 0, 0.08);
+
+    text-align: center;
+
+    position: relative;
+    z-index: 5;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   JUDUL
+   ========================================= */
+
+.judul-edukasi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    margin-bottom: 15px;
+}
+
+.judul-edukasi h1 {
+    margin: 0;
+
+    color: #0757b8;
+
+    font-size: 38px;
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    text-shadow:
+        0 3px 0 #d8ecff,
+        0 5px 8px rgba(0, 80, 160, 0.15);
+}
+
+.judul-bintang {
+    font-size: 38px;
+    color: #ffc928;
+
+    animation: bintangGoyang 2s infinite ease-in-out;
+}
+
+.judul-bintang.pink {
+    color: #ff719d;
+    animation-delay: .5s;
+}
+
+@keyframes bintangGoyang {
+
+    0%, 100% {
+        transform: rotate(-8deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(8deg) scale(1.15);
+    }
+}
+
+
+/* =========================================
+   DESKRIPSI
+   ========================================= */
+
+.deskripsi-edukasi {
+    margin: 0 auto 30px;
+
+    max-width: 700px;
+
+    color: #333;
+
+    font-size: 21px;
+    line-height: 1.6;
+}
+
+.deskripsi-edukasi strong {
+    color: #0757b8;
+}
+
+
+/* =========================================
+   VIDEO
+   ========================================= */
+
+.video-wrapper {
+    width: 100%;
+
+    position: relative;
+
+    padding: 10px;
+
+    box-sizing: border-box;
+
+    background: #0876d1;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 0 #005aa8,
+        0 12px 25px rgba(0, 80, 150, 0.25);
+}
+
+.video-wrapper video {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+
+    background: #222;
+
+    border-radius: 12px;
+}
+
+
+/* =========================================
+   KUCING
+   ========================================= */
+
+.kucing-edukasi {
+    position: absolute;
+
+    width: 145px;
+    height: auto;
+
+    left: -75px;
+    top: -90px;
+
+    z-index: 10;
+
+    animation:
+        kucingLoncat 2.5s infinite ease-in-out;
+
+    filter: drop-shadow(
+        0 7px 5px rgba(0, 0, 0, 0.15)
+    );
+}
+
+@keyframes kucingLoncat {
+
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(2deg);
+    }
+}
+
+
+/* =========================================
+   PESAN EDUKASI
+   ========================================= */
+
+.pesan-edukasi {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    margin: 30px auto 25px;
+
+    padding: 13px 20px;
+
+    max-width: 650px;
+
+    background: #fff7d6;
+
+    border: 2px solid #ffe477;
+
+    border-radius: 20px;
+
+    box-sizing: border-box;
+}
+
+.pesan-edukasi span {
+    font-size: 27px;
+}
+
+.pesan-edukasi p {
+    margin: 0;
+
+    color: #725900;
+
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   TOMBOL KEMBALI
+   ========================================= */
+
+.btn-edukasi {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    min-width: 280px;
+
+    padding: 17px 30px;
+
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        180deg,
+        #0870d4,
+        #0457b5
+    );
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    border-radius: 50px;
+
+    font-size: 21px;
+    font-weight: 800;
+
+    box-shadow:
+        0 6px 0 #03468f,
+        0 10px 20px rgba(0, 80, 160, 0.25);
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+.icon-rumah {
+    font-size: 25px;
+}
+
+.btn-edukasi:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 0 #03468f,
+        0 15px 25px rgba(0, 80, 160, 0.30);
+}
+
+.btn-edukasi:active {
+    transform: translateY(2px);
+
+    box-shadow:
+        0 3px 0 #03468f;
+}
+
+
+/* =========================================
+   DEKORASI
+   ========================================= */
+
+.edukasi-dekorasi {
+    position: fixed;
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+.dekorasi-bintang {
+    left: 7%;
+    top: 18%;
+
+    color: #ffd43b;
+
+    font-size: 55px;
+
+    animation: dekorasiFloat 3s infinite ease-in-out;
+}
+
+.bintang-2 {
+    left: auto;
+    right: 8%;
+    top: 25%;
+
+    color: #ff78a7;
+
+    font-size: 45px;
+
+    animation-delay: 1s;
+}
+
+.dekorasi-hati {
+    right: 8%;
+    bottom: 20%;
+
+    color: #ff719d;
+
+    font-size: 45px;
+
+    animation: dekorasiFloat 3.5s infinite ease-in-out;
+}
+
+@keyframes dekorasiFloat {
+
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(8deg);
+    }
+}
+
+
+/* =========================================
+   AWAN
+   ========================================= */
+
+.awan {
+    position: fixed;
+
+    width: 130px;
+    height: 45px;
+
+    background: rgba(255,255,255,.75);
+
+    border-radius: 50px;
+
+    z-index: 0;
+
+    pointer-events: none;
+}
+
+.awan::before,
+.awan::after {
+    content: "";
+
+    position: absolute;
+
+    background: rgba(255,255,255,.75);
+
+    border-radius: 50%;
+}
+
+.awan::before {
+    width: 55px;
+    height: 55px;
+
+    left: 20px;
+    bottom: 10px;
+}
+
+.awan::after {
+    width: 70px;
+    height: 70px;
+
+    right: 15px;
+    bottom: 5px;
+}
+
+.awan-1 {
+    left: -30px;
+    top: 12%;
+
+    animation: awanBergerak 18s linear infinite;
+}
+
+.awan-2 {
+    right: -40px;
+    top: 70%;
+
+    transform: scale(.8);
+
+    animation: awanBergerak2 22s linear infinite;
+}
+
+@keyframes awanBergerak {
+
+    0% {
+        transform: translateX(-50px);
+    }
+
+    50% {
+        transform: translateX(80px);
+    }
+
+    100% {
+        transform: translateX(-50px);
+    }
+}
+
+@keyframes awanBergerak2 {
+
+    0% {
+        transform: translateX(50px) scale(.8);
+    }
+
+    50% {
+        transform: translateX(-100px) scale(.8);
+    }
+
+    100% {
+        transform: translateX(50px) scale(.8);
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE HP
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .edukasi-page {
+        padding: 25px 12px;
+    }
+
+    .edukasi-card {
+        width: 96%;
+
+        padding: 30px 20px 35px;
+
+        border-radius: 25px;
+    }
+
+    .judul-edukasi {
+        gap: 8px;
+    }
+
+    .judul-edukasi h1 {
+        font-size: 28px;
+    }
+
+    .judul-bintang {
+        font-size: 27px;
+    }
+
+    .deskripsi-edukasi {
+        font-size: 17px;
+
+        margin-bottom: 25px;
+    }
+
+    .video-wrapper {
+        padding: 6px;
+
+        border-radius: 15px;
+    }
+
+    .kucing-edukasi {
+        width: 100px;
+
+        left: -35px;
+        top: -65px;
+    }
+
+    .pesan-edukasi {
+        padding: 11px 14px;
+    }
+
+    .pesan-edukasi p {
+        font-size: 14px;
+    }
+
+    .btn-edukasi {
+        width: 100%;
+
+        min-width: 0;
+
+        font-size: 18px;
+
+        padding: 15px 20px;
+    }
+
+    .dekorasi-bintang {
+        font-size: 35px;
+    }
+
+    .bintang-2 {
+        font-size: 30px;
+    }
+
+    .dekorasi-hati {
+        font-size: 30px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .edukasi-card {
+        padding: 25px 15px 30px;
+    }
+
+    .judul-edukasi h1 {
+        font-size: 23px;
+    }
+
+    .judul-bintang {
+        font-size: 22px;
+    }
+
+    .deskripsi-edukasi {
+        font-size: 15px;
+    }
+
+    .kucing-edukasi {
+        width: 80px;
+
+        left: -25px;
+        top: -50px;
+    }
+
+    .pesan-edukasi {
+        margin-top: 25px;
+    }
+
+    .btn-edukasi {
+        font-size: 16px;
+    }
+}
+
